@@ -1,0 +1,1050 @@
+{
+  "commit": "50d12aa3b2ccfd829f68580af6f169f276c8a66f",
+  "tree": "33dfc598576ae3b9ee9881f7d4cdc4526b7ae8b8",
+  "original_file_sha256": {
+    "workroom/data/office.json": "4c4b4177c606fdc6cf5ad356ba40a5678cc92118cd2c28b87c7ce5777044f105",
+    "workroom/src/engine.js": "f1ca38bde308ae773ccd193ec4a18099c5e51ce3a166441e2a7a6b51979d2bff",
+    "workroom/src/operations.js": "f3bb35dd200ba57f352570bee368eae235652f7359e985085a263546889e254f",
+    "workroom/src/worker.js": "2d06e33d353d36cb7cc0749cfcf570fec9e35ae2edeacf00adfecc7019859cf7",
+    "workroom/src/order.js": "38ad3cd072c8bd4e21d026f27dae6fb364f70a9714c6e640af25eacf00e8273f",
+    "workroom/src/corrections.js": "9f11f23f7a9c430dfc6a8da8334bb8aaa15a979121991854edac9834a8ab660d",
+    "workroom/src/adaptive-host.js": "564c39a6c7098610492040171d1f7f95b41b57e4f63a8b4fd9fb1cb9d4ec787f",
+    "workroom/src/work-local.js": "4bf13aacf3e8b6848bdf5c4ace861326f407f6031b60f4804aff45a0447bc7c6",
+    "workroom/src/work-scope.js": "463891bf96ae7e25b9afece62928d577a87c7a3435fe261065981af125e227b0",
+    "workroom/src/work-capacity.js": "df1b6a0d4569b40c273234e5584da0e120caafbcea019a38f1e70a277a042bdb",
+    "workroom/src/work-capacity-ui.js": "0cd5273e737d81e5f026d9b380b895d311c6b38682617275f80673d95fb5878a",
+    "workroom/src/work-facts.js": "2590c1248e89a8c113fee00e440e9e9ef57e3bc473813530a6ed4d487fea660a",
+    "workroom/src/work-revision.js": "0608170db6899f086c10e4cd78ba609db08d5e5332a1b28c510e7e2960937127",
+    "workroom/src/work-impact.js": "6867aa7afa10068a3788f7d11848185be6d04994de9e7474b52c6294f09f27cb",
+    "workroom/src/work-contract.js": "f74c2519106f57938d33d69d95bb6bc93102ac41d7b3ca2ef702802bba98274b",
+    "workroom/src/work-sharing.js": "0071e7da260ab37b361e3af541441ea5d07022f53df3094256c6c05183929067",
+    "workroom/src/work-host.js": "374fa492ee8c434c29f2980e11285c3b751625a4212daa14e9909e7d6961e195",
+    "workroom/src/authority.js": "af8c87be01e2c9c23b32cb7bb5123e43eb9ea68335ca16883064333c47cbfcfc",
+    "workroom/src/record.js": "2ce35fbf2208edf93e3ed85e381223817586037823a906a12190bf05c94f5e09",
+    "workroom/src/files.js": "d11098abb1cb56e2fe97a8533744d05d13725bdc94e4c04cb1ff135f5f16f37a"
+  },
+  "lines_1_based_inclusive": [
+    {
+      "path": "workroom/data/office.json",
+      "original": [
+        1,
+        6
+      ],
+      "kernel": [
+        5,
+        10
+      ],
+      "sha256": "a063895a1123e9024febe594c246e2c0890914986e23144db31e23aea43c831e"
+    },
+    {
+      "path": "workroom/src/engine.js",
+      "original": [
+        15,
+        26
+      ],
+      "kernel": [
+        14,
+        25
+      ],
+      "sha256": "cfe738148aa52370477d3d8b3eef73528a4ada24d8ce4a76f49ce4044d0b81d6"
+    },
+    {
+      "path": "workroom/src/engine.js",
+      "original": [
+        33,
+        36
+      ],
+      "kernel": [
+        27,
+        30
+      ],
+      "sha256": "ded983e9679520f68756589889cd204ebc64fcbfc21b1b0bf8e6c00e5be4f869"
+    },
+    {
+      "path": "workroom/src/engine.js",
+      "original": [
+        50,
+        56
+      ],
+      "kernel": [
+        32,
+        38
+      ],
+      "sha256": "36f5c139e0a25a8e92365bb6da90b536fa16a821dcbff8cc5c5bc9171b221309"
+    },
+    {
+      "path": "workroom/src/engine.js",
+      "original": [
+        555,
+        558
+      ],
+      "kernel": [
+        40,
+        43
+      ],
+      "sha256": "bea67fd4d1fc19a12e25d7178bf8b36d4ff0d29ac79a3b459e046d6fe962ef19"
+    },
+    {
+      "path": "workroom/src/operations.js",
+      "original": [
+        4,
+        8
+      ],
+      "kernel": [
+        45,
+        49
+      ],
+      "sha256": "c6e9e4b5a3f657a965dc0beff0a01de4938de3c18ffa0479df3d521c491f2931"
+    },
+    {
+      "path": "workroom/src/worker.js",
+      "original": [
+        1,
+        1
+      ],
+      "kernel": [
+        51,
+        51
+      ],
+      "sha256": "af93a7fa8b2254181cf96b75d603e795b458ca0919b7629219ffa54dd30146b1"
+    },
+    {
+      "path": "workroom/src/order.js",
+      "original": [
+        346,
+        348
+      ],
+      "kernel": [
+        53,
+        55
+      ],
+      "sha256": "a667087a8f889e567ebea336dd53c9478864dea85bcfe03fc2035c3eb48cc745"
+    },
+    {
+      "path": "workroom/src/corrections.js",
+      "original": [
+        1027,
+        1036
+      ],
+      "kernel": [
+        57,
+        66
+      ],
+      "sha256": "cc21870ede073cf4e80e26635092d231afd0938695d98eec0354a77d184f0207"
+    },
+    {
+      "path": "workroom/src/adaptive-host.js",
+      "original": [
+        2,
+        13
+      ],
+      "kernel": [
+        68,
+        79
+      ],
+      "sha256": "bcf80b486c585213e4956ef783277ddfbf9add5d5055ffea6a67b932289b59bd"
+    },
+    {
+      "path": "workroom/src/adaptive-host.js",
+      "original": [
+        15,
+        19
+      ],
+      "kernel": [
+        81,
+        85
+      ],
+      "sha256": "5702aabc92bdf08bcdcdf3c4bb5e65261a45ca831cf7d5f7ba6cc5493a73d580"
+    },
+    {
+      "path": "workroom/src/adaptive-host.js",
+      "original": [
+        74,
+        77
+      ],
+      "kernel": [
+        87,
+        90
+      ],
+      "sha256": "f87545dedd04f5c45c218f7aad02b4b83a61cf1212006a8b68ab3e80486521ae"
+    },
+    {
+      "path": "workroom/src/work-local.js",
+      "original": [
+        105,
+        105
+      ],
+      "kernel": [
+        92,
+        92
+      ],
+      "sha256": "8e83969b9b807ab50c5bfc9b4b4e38c07b8b4c8c96363bbf56208c5ca1e3d445"
+    },
+    {
+      "path": "workroom/src/work-scope.js",
+      "original": [
+        29,
+        30
+      ],
+      "kernel": [
+        96,
+        97
+      ],
+      "sha256": "d622605c8a48ef983ca91dc5f5fae2e0d7911a1c51157b0b4528c38f6c26f5bd"
+    },
+    {
+      "path": "workroom/src/work-scope.js",
+      "original": [
+        35,
+        220
+      ],
+      "kernel": [
+        101,
+        286
+      ],
+      "sha256": "67a99b2e39ee07b6d92749f61d43d786bb4cab8870f94afd81fae6f9bf17b232"
+    },
+    {
+      "path": "workroom/src/work-scope.js",
+      "original": [
+        223,
+        229
+      ],
+      "kernel": [
+        290,
+        296
+      ],
+      "sha256": "127c2a0b6992444a5b663c677705c85a25b3dfd33b68d224c11ffebf979f24e7"
+    },
+    {
+      "path": "workroom/src/work-capacity.js",
+      "original": [
+        1,
+        249
+      ],
+      "kernel": [
+        298,
+        546
+      ],
+      "sha256": "df1b6a0d4569b40c273234e5584da0e120caafbcea019a38f1e70a277a042bdb"
+    },
+    {
+      "path": "workroom/src/work-capacity-ui.js",
+      "original": [
+        1,
+        83
+      ],
+      "kernel": [
+        548,
+        630
+      ],
+      "sha256": "0cd5273e737d81e5f026d9b380b895d311c6b38682617275f80673d95fb5878a"
+    },
+    {
+      "path": "workroom/src/work-facts.js",
+      "original": [
+        3,
+        5
+      ],
+      "kernel": [
+        632,
+        634
+      ],
+      "sha256": "18ddad93c94271906e9fd6ff9897466ed51f1311023a8546a18c08096953be59"
+    },
+    {
+      "path": "workroom/src/work-facts.js",
+      "original": [
+        7,
+        20
+      ],
+      "kernel": [
+        636,
+        649
+      ],
+      "sha256": "fc8d10e4e7fea7f838a00fac9e92531edb948183b023f6e321eb4f175dbaa69d"
+    },
+    {
+      "path": "workroom/src/work-facts.js",
+      "original": [
+        84,
+        86
+      ],
+      "kernel": [
+        651,
+        653
+      ],
+      "sha256": "55c153e4e80f1df64a4107f72a50349f6c53f764df17492da1e75cbec94494e0"
+    },
+    {
+      "path": "workroom/src/work-facts.js",
+      "original": [
+        146,
+        150
+      ],
+      "kernel": [
+        658,
+        662
+      ],
+      "sha256": "331c4ee4415375092e1257f8678df9fdde9eef3ab238824fffb7cbd007105d60"
+    },
+    {
+      "path": "workroom/src/work-facts.js",
+      "original": [
+        171,
+        177
+      ],
+      "kernel": [
+        664,
+        670
+      ],
+      "sha256": "d492eeca31229cefa94ae76180ec3f41b8bd655c0248e3e97280f0f88357f684"
+    },
+    {
+      "path": "workroom/src/work-facts.js",
+      "original": [
+        261,
+        262
+      ],
+      "kernel": [
+        672,
+        673
+      ],
+      "sha256": "68e822b7e7ae3994371040555a45aa8738fa1bd326719f15d1f50b63d08041db"
+    },
+    {
+      "path": "workroom/src/work-facts.js",
+      "original": [
+        345,
+        346
+      ],
+      "kernel": [
+        678,
+        679
+      ],
+      "sha256": "00ca9b4ba88549db91f81cd9c33dc401b39ceb32afca72c79c8c691936b5c170"
+    },
+    {
+      "path": "workroom/src/work-facts.js",
+      "original": [
+        383,
+        384
+      ],
+      "kernel": [
+        684,
+        685
+      ],
+      "sha256": "c0183445cc716fda7d2e2263d1633e521eaf51942a02fe12ff92219035d1f667"
+    },
+    {
+      "path": "workroom/src/work-facts.js",
+      "original": [
+        393,
+        403
+      ],
+      "kernel": [
+        687,
+        697
+      ],
+      "sha256": "0384a43da56de03b83bd6c4d1116cfbf05f82c359f950dcaf2171734f5aa1224"
+    },
+    {
+      "path": "workroom/src/work-revision.js",
+      "original": [
+        173,
+        177
+      ],
+      "kernel": [
+        699,
+        703
+      ],
+      "sha256": "16b6495714dc1602357741c33a2644aa1cc0b72ce12f7c1b1916f0f26b8d1331"
+    },
+    {
+      "path": "workroom/src/work-revision.js",
+      "original": [
+        3,
+        11
+      ],
+      "kernel": [
+        705,
+        713
+      ],
+      "sha256": "1887f56f37abdcaad88e2d7e86774f960ab601b2576aace89dd1c293277c35d4"
+    },
+    {
+      "path": "workroom/src/work-revision.js",
+      "original": [
+        41,
+        42
+      ],
+      "kernel": [
+        715,
+        716
+      ],
+      "sha256": "9b91eabf320ebdee08bf3937b69d7dae55565e21b15832477482f4dd7027bd89"
+    },
+    {
+      "path": "workroom/src/work-revision.js",
+      "original": [
+        58,
+        59
+      ],
+      "kernel": [
+        721,
+        722
+      ],
+      "sha256": "d2693d1eec3af479a3db88fc543270dc45f4466dc305d80a090a03964abbf8b1"
+    },
+    {
+      "path": "workroom/src/work-revision.js",
+      "original": [
+        61,
+        63
+      ],
+      "kernel": [
+        726,
+        728
+      ],
+      "sha256": "842cb089d5bd8de05354e8747c8629418f49023a258f4b882d4eebdea0e24f42"
+    },
+    {
+      "path": "workroom/src/work-revision.js",
+      "original": [
+        68,
+        82
+      ],
+      "kernel": [
+        730,
+        744
+      ],
+      "sha256": "92736d7d881e1d4e90ab5685efa7eb09f001093a6b3b85fe2b392b6bf6140aa6"
+    },
+    {
+      "path": "workroom/src/work-revision.js",
+      "original": [
+        84,
+        90
+      ],
+      "kernel": [
+        746,
+        752
+      ],
+      "sha256": "7f20d102109679c81de38247bd980fdfe019e47b3cae03e28ca3fde93283c36e"
+    },
+    {
+      "path": "workroom/src/work-impact.js",
+      "original": [
+        65,
+        71
+      ],
+      "kernel": [
+        754,
+        760
+      ],
+      "sha256": "4b3501638b39e2fd5da24dc3401ec99be0aa841f3c712e86939cd8b9d1930549"
+    },
+    {
+      "path": "workroom/src/work-contract.js",
+      "original": [
+        1,
+        117
+      ],
+      "kernel": [
+        765,
+        881
+      ],
+      "sha256": "38846f7284bdc1cf866e4547e1567c9743bf346f572a969180dafe402ab1430e"
+    },
+    {
+      "path": "workroom/src/work-contract.js",
+      "original": [
+        119,
+        119
+      ],
+      "kernel": [
+        885,
+        885
+      ],
+      "sha256": "9c0e2a1509175b6909f3250600ac800f9ab009d557b1f41c6dba9dd859e63418"
+    },
+    {
+      "path": "workroom/src/work-contract.js",
+      "original": [
+        126,
+        128
+      ],
+      "kernel": [
+        887,
+        889
+      ],
+      "sha256": "9d51218b99956eb7fec41cdb1f58ef667247b43cc51093f00ee70c3e73a7f547"
+    },
+    {
+      "path": "workroom/src/work-contract.js",
+      "original": [
+        130,
+        136
+      ],
+      "kernel": [
+        891,
+        897
+      ],
+      "sha256": "9b6f26679b89c4c12c2d9f9f544084bf9dba5a51971ee0fe2305c1959f3cd130"
+    },
+    {
+      "path": "workroom/src/work-contract.js",
+      "original": [
+        138,
+        138
+      ],
+      "kernel": [
+        899,
+        899
+      ],
+      "sha256": "171c7062d7ab4e3a4aaa67a9f9fb1333ca0c35e9abffd345487d0ba055be245f"
+    },
+    {
+      "path": "workroom/src/work-contract.js",
+      "original": [
+        141,
+        196
+      ],
+      "kernel": [
+        901,
+        956
+      ],
+      "sha256": "16110085299e331e01b463260cdc2216a239690b5bb8de7224385eba4151b931"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        1,
+        12
+      ],
+      "kernel": [
+        958,
+        969
+      ],
+      "sha256": "df270e5117e82000494ce2b508012c8989c26407cb8275e52f066b5e6cfe284b"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        14,
+        15
+      ],
+      "kernel": [
+        971,
+        972
+      ],
+      "sha256": "fe14a4fdbd4c345693424e32f16d4b012ad0dccc71d46fb86c0661bc3cd20ebc"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        21,
+        22
+      ],
+      "kernel": [
+        977,
+        978
+      ],
+      "sha256": "cb5dc42acf9a60ebc0ce87a4121bc47a7173317dbc9bdff70e86702d2853568f"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        28,
+        32
+      ],
+      "kernel": [
+        983,
+        987
+      ],
+      "sha256": "95cfeccc084d6b8e32fcca042b7d0173e7880737f79ca4b238db79909d7bc86b"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        34,
+        39
+      ],
+      "kernel": [
+        991,
+        996
+      ],
+      "sha256": "02654263278ad91555d8cebc8c57a23b88fe97c43cd472320eae0673c806d53e"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        41,
+        54
+      ],
+      "kernel": [
+        998,
+        1011
+      ],
+      "sha256": "74667c296c9ef788653fbbb45badaeb61266bf54f3bb70b210dbbf8f4fb6fbce"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        98,
+        99
+      ],
+      "kernel": [
+        1016,
+        1017
+      ],
+      "sha256": "1dd718a4529b2b41b5d5425d53763737a4e9379a0fb94e12aa441165cf251f04"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        101,
+        109
+      ],
+      "kernel": [
+        1021,
+        1029
+      ],
+      "sha256": "6eb14654c546efc98118edfba89d3037aba793849abb6fa46dab71ed9a15384e"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        112,
+        113
+      ],
+      "kernel": [
+        1031,
+        1032
+      ],
+      "sha256": "d87e11c3aa8d43fb8fbc98059a926a5631a1bf1e2d3f8df3953ef12ebad8ccea"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        116,
+        124
+      ],
+      "kernel": [
+        1037,
+        1045
+      ],
+      "sha256": "ab0666e1896c17d057c124b24c880512d8cd366dac17d4a0179cde1a350f843f"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        141,
+        142
+      ],
+      "kernel": [
+        1051,
+        1052
+      ],
+      "sha256": "0930331b6ac5b2797e8bcfb0f3e0f1dc1b733b6fadeacd29222b69020b3094f4"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        154,
+        160
+      ],
+      "kernel": [
+        1054,
+        1060
+      ],
+      "sha256": "f827c01f4606f2c6662639af0d3fe5175b84d17af5d5f167ad73904d291f75f4"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        161,
+        163
+      ],
+      "kernel": [
+        1064,
+        1066
+      ],
+      "sha256": "4b34cc7f8b0ee253bfec98f9234111ea15039a38d641af824bf203cbf2dd44ad"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        165,
+        175
+      ],
+      "kernel": [
+        1070,
+        1080
+      ],
+      "sha256": "99424900a5ddb7485b4a1eb0165b61c3c403e8733bab5ad965f667e561f7bd64"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        177,
+        178
+      ],
+      "kernel": [
+        1082,
+        1083
+      ],
+      "sha256": "55b7eb170366fe794a6a16672ee40c0d2cd3169575525832a8129b1734bf8551"
+    },
+    {
+      "path": "workroom/src/work-sharing.js",
+      "original": [
+        184,
+        188
+      ],
+      "kernel": [
+        1085,
+        1089
+      ],
+      "sha256": "8dba9e6d64fda5cd098db63795ce27109467ebdb29f59e851b0deae64baaf556"
+    },
+    {
+      "path": "workroom/src/work-host.js",
+      "original": [
+        104,
+        113
+      ],
+      "kernel": [
+        1091,
+        1100
+      ],
+      "sha256": "de9a0ad7c0e3fdc38c664d80d7f13b40fa3e74e7baa6a6f38fed45cad4d92183"
+    },
+    {
+      "path": "workroom/src/work-host.js",
+      "original": [
+        172,
+        172
+      ],
+      "kernel": [
+        1102,
+        1102
+      ],
+      "sha256": "e3c47f267e93973fc7fd24106ffedf15b24a799721964b9b3191fd0b27225033"
+    },
+    {
+      "path": "workroom/src/work-host.js",
+      "original": [
+        173,
+        178
+      ],
+      "kernel": [
+        1106,
+        1111
+      ],
+      "sha256": "6af8354b091dfaa46ec7e448c5ee81eadea14790208b0de9e4db4432e825e81f"
+    },
+    {
+      "path": "workroom/src/work-host.js",
+      "original": [
+        183,
+        184
+      ],
+      "kernel": [
+        1113,
+        1114
+      ],
+      "sha256": "0cc06c0804c149a5f3986b0c9aaeb9701bfaf6ae252845dabab4c8b6a5fc5c71"
+    },
+    {
+      "path": "workroom/src/work-host.js",
+      "original": [
+        186,
+        190
+      ],
+      "kernel": [
+        1118,
+        1122
+      ],
+      "sha256": "67cb118d87c51477a737f9b9119ebee028a13e0d883d539349efa098addbbcdb"
+    },
+    {
+      "path": "workroom/src/work-host.js",
+      "original": [
+        193,
+        193
+      ],
+      "kernel": [
+        1124,
+        1124
+      ],
+      "sha256": "f5408cc8976d3b549a7fd43c5d340dee4c8c95f8939242d668348b882b338bcd"
+    },
+    {
+      "path": "workroom/src/work-host.js",
+      "original": [
+        207,
+        210
+      ],
+      "kernel": [
+        1126,
+        1129
+      ],
+      "sha256": "faa618634671af3f7912d1a1ea9fcef09c1806a9bae4d2320afe1eb6a53fd4ba"
+    },
+    {
+      "path": "workroom/src/authority.js",
+      "original": [
+        296,
+        304
+      ],
+      "kernel": [
+        1136,
+        1144
+      ],
+      "sha256": "1bd9e52c448a84049901db804415dc51ada08deccd0b35fc9d0bf3823e42b02e"
+    },
+    {
+      "path": "workroom/src/record.js",
+      "original": [
+        4,
+        22
+      ],
+      "kernel": [
+        1146,
+        1164
+      ],
+      "sha256": "67dcf813ceb42a136c3988224d80ca034d43e943547278b129bcb51cc7e7730e"
+    },
+    {
+      "path": "workroom/src/record.js",
+      "original": [
+        24,
+        26
+      ],
+      "kernel": [
+        1168,
+        1170
+      ],
+      "sha256": "4fd4bdbe9852ffda30b0f076133728db170fcb33aa6aee46b025a2d906be56dc"
+    },
+    {
+      "path": "workroom/src/record.js",
+      "original": [
+        57,
+        62
+      ],
+      "kernel": [
+        1175,
+        1180
+      ],
+      "sha256": "a5dd58394129b130cffa9887bd2b99a16eef3e2f28fb46bd28b26af4a8091da8"
+    },
+    {
+      "path": "workroom/src/record.js",
+      "original": [
+        64,
+        71
+      ],
+      "kernel": [
+        1182,
+        1189
+      ],
+      "sha256": "7fee6b115cef05d18905d27ed47f90e2cb80cf5a7e668c9555454f4e01e2f725"
+    },
+    {
+      "path": "workroom/src/record.js",
+      "original": [
+        77,
+        93
+      ],
+      "kernel": [
+        1194,
+        1210
+      ],
+      "sha256": "c3f8e854deb959674bfbb0eb89ed33891d9461d42428756bc958ed50841b396c"
+    },
+    {
+      "path": "workroom/src/record.js",
+      "original": [
+        95,
+        96
+      ],
+      "kernel": [
+        1212,
+        1213
+      ],
+      "sha256": "a65e5c46fb797d209cf6e62a3f9dcbdaaf99bfe7d833a17b8d1d127d3e02d4da"
+    },
+    {
+      "path": "workroom/src/record.js",
+      "original": [
+        99,
+        121
+      ],
+      "kernel": [
+        1215,
+        1237
+      ],
+      "sha256": "b555b5898499c12caaccd211e7775e94fda533a13251783bd46bd4b702b6e4c7"
+    },
+    {
+      "path": "workroom/src/record.js",
+      "original": [
+        133,
+        135
+      ],
+      "kernel": [
+        1239,
+        1241
+      ],
+      "sha256": "938b4fc5b5dfb7a29ff9802021aea082a28b50789529a5e679efecdeb688d797"
+    },
+    {
+      "path": "workroom/src/record.js",
+      "original": [
+        193,
+        196
+      ],
+      "kernel": [
+        1243,
+        1246
+      ],
+      "sha256": "f3c32afd7dfe8333237fbc6c5548941ff2588445fda0a4482310eabcc1a15589"
+    },
+    {
+      "path": "workroom/src/authority.js",
+      "original": [
+        168,
+        169
+      ],
+      "kernel": [
+        1248,
+        1249
+      ],
+      "sha256": "c3e177fe6b463b699580965068aa016f9c9380058fae6ce1aa74e310307a32bf"
+    },
+    {
+      "path": "workroom/src/authority.js",
+      "original": [
+        173,
+        175
+      ],
+      "kernel": [
+        1254,
+        1256
+      ],
+      "sha256": "0c872e9f061fea2b95e7090f71d8efcc2b80f5625e17f1300f3bedda504f3a2e"
+    },
+    {
+      "path": "workroom/src/files.js",
+      "original": [
+        2,
+        18
+      ],
+      "kernel": [
+        1268,
+        1284
+      ],
+      "sha256": "8398018e48aa3454bf87b14a689f94ad87a9737890a648e3c115b1c8878cac92"
+    },
+    {
+      "path": "workroom/src/files.js",
+      "original": [
+        20,
+        23
+      ],
+      "kernel": [
+        1286,
+        1289
+      ],
+      "sha256": "1fdaac47e0247990a82f9d901a5bb62e0366b0532d48655c65e1dffcc8a02859"
+    },
+    {
+      "path": "workroom/src/files.js",
+      "original": [
+        25,
+        28
+      ],
+      "kernel": [
+        1293,
+        1296
+      ],
+      "sha256": "a3980031d0b0bd252f0ebaf72f8f4c37eb142c75fedae5802853428d4a56ddc3"
+    },
+    {
+      "path": "workroom/src/files.js",
+      "original": [
+        40,
+        48
+      ],
+      "kernel": [
+        1300,
+        1308
+      ],
+      "sha256": "4fa5d1db2dbad3c8d6bae885ef3d51e831fcbfad84d567b75c909ec9e1afeeb5"
+    },
+    {
+      "path": "workroom/src/files.js",
+      "original": [
+        73,
+        79
+      ],
+      "kernel": [
+        1312,
+        1318
+      ],
+      "sha256": "2d18a886d50855a0d6cbd1c8524a01ed5b40cb6891c39a49f30eaff77a8813ab"
+    },
+    {
+      "path": "workroom/src/files.js",
+      "original": [
+        104,
+        105
+      ],
+      "kernel": [
+        1320,
+        1321
+      ],
+      "sha256": "66565306b6f082cb15ac45f0e87e3dffe4366e238cdf266f87842c605ae2e870"
+    },
+    {
+      "path": "workroom/src/files.js",
+      "original": [
+        257,
+        269
+      ],
+      "kernel": [
+        1323,
+        1335
+      ],
+      "sha256": "04c3d6f34e2d7bf3a1d54e462694822dd5604dc5562c253ae7cc3ac049d644f7"
+    },
+    {
+      "path": "workroom/src/adaptive-host.js",
+      "original": [
+        408,
+        413
+      ],
+      "kernel": [
+        1342,
+        1347
+      ],
+      "sha256": "e6c48177e7b3db9d5562bbee3c231b91c1fd47db60185987fa32ba12528b45bc"
+    },
+    {
+      "path": "workroom/src/adaptive-host.js",
+      "original": [
+        347,
+        356
+      ],
+      "kernel": [
+        1354,
+        1363
+      ],
+      "sha256": "bcc721972f44a24779c7aa7f50e9705e21ec2aabe49b9c48675de874f89b31be"
+    }
+  ],
+  "excluded": "All other paths and all unlisted lines. No original repository or test data included.",
+  "new": "All unmapped kernel lines (including boundary comments), review.js, replay.cjs, index.html, style.css, README.md, SOURCES.json and SHA256SUMS."
+}
