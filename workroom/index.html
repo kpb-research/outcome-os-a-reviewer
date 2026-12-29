@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Outcome OS A · Workroom</title>
+<link rel="stylesheet" href="work.css">
+<script defer src="work.js"></script>
+</head>
+<body>
+<header><div class="brand"><span class="stamp">K</span> Outcome OS A <span class="sub">/ Workroom</span></div>
+<nav><select id="prior" aria-label="Reopen saved work"><option value="">Reopen saved work</option></select><button id="new">New job</button></nav></header>
+<main>
+<div id="notice" role="status" aria-live="polite"></div>
+<section id="compose">
+  <div class="eyebrow">Fictional work · Local edition</div>
+  <h1>Can I take this job?</h1>
+  <p>Choose what matters, check the numbers and make an editable handoff. Nothing leaves this computer.</p>
+  <div class="sheet">
+    <label for="mode">What decides it?</label><select id="mode"></select>
+    <label for="request">Your request</label>
+    <textarea id="request" maxlength="560" rows="3" placeholder="Describe the work and the decision you need."></textarea>
+    <div class="bar"><button id="open" class="primary">Start a job <span aria-hidden="true">→</span></button><button id="replace">Use example</button></div>
+  </div>
+  <p class="caption">Offline, the choice above determines the calculation. Your words carry through to the file. Enter the numbers yourself or try the example. Roles are simulated.</p>
+</section>
+<section id="desk" hidden>
+  <div class="eyebrow" id="version"></div>
+  <h1 id="title"></h1><p id="prompt"></p>
+  <div class="cols">
+   <div>
+    <div class="sheet" id="editor">
+     <div class="bar"><h2>Job details</h2><button id="example">Fill example</button></div>
+     <p id="ask"></p><div id="fields"></div>
+     <label class="check"><input type="checkbox" id="confirm"><span id="terms"></span></label>
+     <div class="bar"><button class="primary" id="save">Save facts</button><button id="scenario">Preview only</button><button id="reset">Discard changes</button></div>
+     <div id="preview" hidden></div>
+    </div>
+    <div class="sheet"><label for="note">Owner note for the file</label>
+      <textarea id="note" rows="2" maxlength="400" placeholder="Keep a handoff detail with this job."></textarea>
+      <button id="saveNote">Save note</button></div>
+    <details class="sheet" id="roles"><summary>Try a contributor correction</summary>
+      <p>Assign one field for this revision. Change one amount above, then try the contributor action. The app models both roles here.</p>
+      <label for="right">Assignment</label><select id="right"></select>
+      <div class="bar"><button id="grant">Set scope as owner</button><button id="contribute">Apply as contributor</button></div>
+      <p id="scope"></p>
+    </details>
+   </div>
+   <div><div class="sheet sticky">
+     <div class="eyebrow">Saved decision</div><div id="decision" aria-live="polite"></div>
+     <p id="why"></p>
+     <div class="actions">
+      <button id="review">Review these numbers</button>
+      <button id="approve" class="primary">Approve Word download</button>
+      <button id="word" class="primary">Download editable Word</button>
+      <button id="json">Save work record</button>
+     </div>
+     <p class="caption" id="permission"></p>
+     <details><summary>Check sources and history</summary><div id="trace"></div></details>
+   </div></div>
+  </div>
+</section>
+</main>
+<footer>For fictional data only. Jobs persist in this extraction’s local data folder. No external sending, account access or live model. Keep the same folder to reopen your job.</footer>
+</body>
+</html>
